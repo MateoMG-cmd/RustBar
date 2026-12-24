@@ -1,0 +1,3 @@
+[target.x86_64-pc-windows-msvc]
+# Sin depender del redistribuible de Visual C++.
+rustflags = ["-C", "target-feature=+crt-static"]
